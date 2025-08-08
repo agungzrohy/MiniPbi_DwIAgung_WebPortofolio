@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Portfolio</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
     <link rel="stylesheet" href="styles.css">
 </head>
 
@@ -13,7 +14,7 @@
     <header>
         <div class="container">
             <nav>
-                <div class="logo">Web Portfolio </div>
+                <div class="logo">Web Portfolio</div>
                 <div class="nav-links" id="navLinks">
                     <a href="#home">Home</a>
                     <a href="#about">About Me</a>
@@ -31,8 +32,9 @@
 
     <section class="hero" id="home">
         <div class="container">
-            <img src="images/profile.jpg" alt="Professional portrait of Dwi Agung Rohy" class="profile-image">
-            <div class="hero-content">
+            <img src="images/profile.jpg" alt="Professional portrait of Dwi Agung Rohy" class="profile-image"
+                data-aos="fade-up" data-aos-duration="1000">
+            <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
                 <h1>Dwi Agung Rohy</h1>
                 <p>Web Development & Data Analytics</p>
                 <a href="#contact" class="btn">Contact Me</a>
@@ -44,7 +46,7 @@
         <div class="container">
             <h2 class="section-title">Data diri</h2>
             <div class="about-content">
-                <div class="about-text">
+                <div class="about-text data-diri-box" data-aos="fade-up" data-aos-duration="1000">
                     <h3>Halo , Saya Dwi Agung Rohy</h3>
                     <p>Saya seorang mahasiswa Universitas Bina Sarana Informatika jurusan Informatika, saat ini berada
                         di semester 5. Saya memiliki minat yang kuat di bidang teknologi informasi, khususnya dalam web
@@ -58,9 +60,9 @@
                     </p>
 
                 </div>
-                <div class="personal-info">
+                <div class="personal-info personal-info-box" data-aos="fade-up" data-aos-duration="1000">
                     <div class="info-item">
-                        <span>Name:</span>
+                        <span>Nama:</span>
                         <span>Dwi Agung Rohy</span>
                     </div>
                     <div class="info-item">
@@ -76,7 +78,7 @@
                         <span>089-678-462-391</span>
                     </div>
                     <div class="info-item">
-                        <span>Alamat</span>
+                        <span>Alamat:</span>
                         <span>Jl. Kelapa ijo</span>
                     </div>
                     <div class="info-item">
@@ -91,7 +93,7 @@
     <section id="skills">
         <div class="container">
             <h2 class="section-title">Keahlian</h2>
-            <div class="skills-container">
+            <div class="skills-container" data-aos="fade-up" data-aos-duration="1000">
                 <div class="skill-category">
                     <h3>Frontend Development</h3>
                     <div class="skill-item">
@@ -218,7 +220,7 @@
     <section id="education">
         <div class="container">
             <h2 class="section-title">Pendidikan dan Pengalaman</h2>
-            <div class="education-container">
+            <div class="education-container" data-aos="fade-up" data-aos-duration="1000">
                 <div class="education-item">
                     <div class="education-year">2023 - SEKARANG</div>
                     <div class="education-details">
@@ -240,57 +242,58 @@
         <div class="container">
             <h2 class="section-title">Projects</h2>
             <div class="projects-container">
-                <div class="project-card">
+                <div class="project-card" data-aos="fade-up" data-aos-duration="1000">
                     <div class="project-image">
-                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e8190e69-5802-4e54-b7b7-74ed89829d4b.png"
-                            alt="E-commerce dashboard interface showing product analytics, sales data, and customer metrics">
+                        <img src="https://cdn6.aptoide.com/imgs/a/c/c/acc264793f101c83cbd0e3c7828f190d_icon.png">
                     </div>
                     <div class="project-info">
-                        <h3>E-Commerce Dashboard</h3>
-                        <p>Dashboard admin yang berfungi dengan fitur data analytics , manajemen barang , manajemen
-                            keuangan , dan manajemen user/karyawan</p>
+                        <h3>StepUp Shoes</h3>
+                        <p>Aplikasi sekaligus web yang saya kembangkan untuk tugas mata kuliah saya , web ini berguna
+                            untuk pembelian sepatu </p>
                         <div class="project-tags">
-                            <div class="project-tag">React</div>
-                            <div class="project-tag">Node.js</div>
-                            <div class="project-tag">MongoDB</div>
+                            <div class="project-tag">Html</div>
+                            <div class="project-tag">Dart</div>
+                            <div class="project-tag">Flutter</div>
                         </div>
-                        <a href="#" class="btn">View Details</a>
+                        <a href="https://github.com/agungzrohy/StepUpShoes_Kelompok7" target="_blank"
+                            rel="noopener noreferrer" class="btn">View Details</a>
                     </div>
                 </div>
 
-                <div class="project-card">
+                <div class="project-card" data-aos="fade-up" data-aos-duration="1000">
                     <div class="project-image">
-                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/eceb84f1-187c-43db-af4d-b77e361012d4.png"
-                            alt="Mobile app interface for a social network featuring user profiles, posts, and messaging">
+                        <img
+                            src="https://play-lh.googleusercontent.com/fAJYh9EbMD-EDiqDSjRZPGI7OKcP-p-jPDc9b-jBeaCy0XOxQRddj9dOCMGv-SL2EVUO">
                     </div>
                     <div class="project-info">
-                        <h3>Social Media App</h3>
-                        <p>Aplikasi mobile dengan fitur chat , post , likes , live dan user interaksi lain nya.</p>
+                        <h3>App Resep Kue</h3>
+                        <p>Aplikasi yang menyediakan resep resep kue dan makanan</p>
                         <div class="project-tags">
-                            <div class="project-tag">React Native</div>
-                            <div class="project-tag">Firebase</div>
-                            <div class="project-tag">Redux</div>
+                            <div class="project-tag">Html</div>
+                            <div class="project-tag">c++</div>
+                            <div class="project-tag">Dart</div>
                         </div>
-                        <a href="#" class="btn">View Details</a>
+                        <a href="https://github.com/agungzrohy/App_Resep_Kue" target="_blank" rel="noopener noreferrer"
+                            class="btn">View Details</a>
                     </div>
                 </div>
 
-                <div class="project-card">
+                <div class="project-card" data-aos="fade-up" data-aos-duration="1000">
                     <div class="project-image">
-                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/294ed4e0-4996-4937-a706-ee34b8172242.png"
-                            alt="Project management tool interface showing task boards, timelines, and team collaboration features">
+                        <img src="images/Screenshot 2025-08-08 100537.png">
                     </div>
                     <div class="project-info">
-                        <h3>Project Management Tool</h3>
-                        <p>Platform buat bekerja sama denganteam untuk manajemen tugas , melihat proggres tugas , dan
-                            koordinasi project
+                        <h3>Prototype Aplikasi KBIH</h3>
+                        <p>Prototype aplikasi haji dibuat untuk tugas kuliah dengan fitur daftar bayar dan cek
+                            keberangkatan
                         </p>
                         <div class="project-tags">
-                            <div class="project-tag">Vue.js</div>
-                            <div class="project-tag">Node.js</div>
-                            <div class="project-tag">PostgreSQL</div>
+                            <div class="project-tag">Figma</div>
+                            <div class="project-tag">UI/UX</div>
+                            <div class="project-tag">FIREBASE</div>
                         </div>
-                        <a href="#" class="btn">View Details</a>
+                        <a href="https://www.figma.com/proto/uYbTWgbBFShcoVg6jcLTub/FIGMA-USER-HAJI-SLS?node-id=1-2062&starting-point-node-id=1%3A2062&t=tvD5lUakov4mHBkl-1"
+                            target="_blank" rel="noopener noreferrer" class="btn">View Details</a>
                     </div>
                 </div>
             </div>
@@ -300,16 +303,18 @@
     <footer id="contact">
         <div class="container">
             <div class="footer-content">
-                <h2 class="section-title" style="color: white;">Hubungi Kami</h2>
-                <p>Silahkan hubungi kami jikan ingin melakukan kolaborasi</p>
+                <h2 class="section-title" style="color: white;">Follow Saya Di Social Media</h2>
+                <p>Silahkan hubungi kami jika ingin melakukan kolaborasi</p>
                 <div class="social-links">
-                    <a href="#"><i class="fab fa-github"></i></a>
-                    <a href="#"><i class="fab fa-linkedin"></i></a>
-                    <a href="#"><i class="fab fa-twitter"></i></a>
-                    <a href="#"><i class="fab fa-instagram"></i></a>
-                    <a href="#"><i class="fas fa-envelope"></i></a>
+                    <a href="https://github.com/agungzrohy" target="_blank" rel="noopener noreferrer"><i
+                            class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/dwi-agung-rohy-a306a1378/" target="_blank"
+                        rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://instagram.com/agungrohy_" target="_blank" rel="noopener noreferrer"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="mailto:dwiagungrohy@gmail.com"><i class="fas fa-envelope"></i></a>
                 </div>
-                <a href="email ke : dwiagungrohy@gmail.com" class="btn">Send Email</a>
+                <a href="contact.html" target="_blank" rel="noopener noreferrer" class="btn">Hubungi Saya</a>
                 <div class="copyright">
                     &copy; 2025 Dwi Agung Rohy. All Rights Reserved.
                 </div>
@@ -317,6 +322,7 @@
         </div>
     </footer>
 
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="script.js"></script>
 </body>
 

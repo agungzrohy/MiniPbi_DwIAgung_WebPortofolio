@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact Form</title>
+    <style>
+        body {
+            background-color: #121212;
+            color: #eee;
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        p.note {
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        p.note a {
+            color: #2196f3;
+            text-decoration: none;
+        }
+
+        form {
+            max-width: 500px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #444;
+            border-radius: 4px;
+            background-color: #222;
+            color: #eee;
+            resize: vertical;
+        }
+
+        textarea {
+            height: 120px;
+        }
+
+        input[type="file"] {
+            margin-top: 10px;
+            color: #eee;
+        }
+
+        button {
+            margin-top: 20px;
+            background-color: #2196f3;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #1976d2;
+        }
+
+        .required {
+            color: #f44336;
+        }
+
+        .btn-home {
+            display: inline-block;
+            margin-bottom: 20px;
+            padding: 10px 20px;
+            background-color: var(--primary-color, #2196f3);
+            color: white;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .btn-home:hover {
+            background-color: #1976d2;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Dwi Agung Rohy</h1>
+    <p class="note">
+        Untuk Pertanyaan Apa Pun Yang Terkait Dengan Saya , silakan Mengirim Pertanyaan Anda kepada kami.
+    <form>
+        <label for="name">Your name<span class="required">*</span></label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Your email<span class="required">*</span></label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="subject">Subject<span class="required">*</span></label>
+        <input type="text" id="subject" name="subject" required />
+
+        <label for="message">Your Message<span class="required">*</span>
+            <textarea id="message" name="message" required></textarea>
+
+            <label for="file">Attach file (translation files, screenshot, etc)</label>
+            <input type="file" id="file" name="file" />
+
+            <button type="submit">Submit</button>
+            <a href="index.html" class="btn-home" style="margin-top: 40px; display: inline-block;">Home</a>
+    </form>
+</body>
+
+</html>

@@ -2,8 +2,15 @@
 const menuBtn = document.getElementById("menuBtn");
 const navLinks = document.getElementById("navLinks");
 
+// Initially hide navLinks on mobile
+navLinks.style.display = "none";
+
 menuBtn.addEventListener("click", () => {
-  navLinks.classList.toggle("active");
+  if (navLinks.style.display === "flex") {
+    navLinks.style.display = "none";
+  } else {
+    navLinks.style.display = "flex";
+  }
 });
 
 // Smooth scrolling for navigation links
@@ -20,7 +27,7 @@ document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
     });
 
     // Close mobile menu if open
-    navLinks.classList.remove("active");
+    navLinks.style.display = "none";
   });
 });
 
@@ -38,24 +45,8 @@ function animateSkillBars() {
   });
 }
 
-// Intersection Observer for scroll animations
-const observer = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        if (entry.target.id === "skills") {
-          animateSkillBars();
-        }
-        entry.target.classList.add("animated");
-      }
-    });
-  },
-  {
-    threshold: 0.1,
-  }
-);
-
-// Observe sections
-document.querySelectorAll("section").forEach((section) => {
-  observer.observe(section);
+AOS.init({
+  duration: 1000,
+  once: false,
+  easing: "ease-in-out",
 });
